@@ -1,6 +1,6 @@
 # macOS Finder for Windows 11
 
-**Author:** 🇮🇷❤️ Hamed Abdollahi (`h2wiga`)
+**Author:** Hamed Abdollahi 🇮🇷❤️ (`h2wiga`)
 
 ![macOS Finder for Windows 11 preview](./preview.png)
 
