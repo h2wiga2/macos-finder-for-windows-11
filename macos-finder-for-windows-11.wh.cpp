@@ -3,7 +3,7 @@
 // @name            macOS Finder for Windows 11
 // @description     Turns File Explorer into a macOS Tahoe-style Finder: floating sidebar, capsule toolbar, traffic lights and a status bar
 // @version         0.5.0
-// @author          Hamed Abdollahi
+// @author          🇮🇷❤️ Hamed Abdollahi
 // @github          https://github.com/h2wiga2
 // @include         *
 // @architecture    x86-64

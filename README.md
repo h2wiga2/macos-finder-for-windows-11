@@ -1,6 +1,8 @@
 # macOS Finder for Windows 11
 
-**Author:** Hamed Abdollahi (`h2wiga`)
+**Author:** 🇮🇷❤️ Hamed Abdollahi (`h2wiga`)
+
+![macOS Finder for Windows 11 preview](./preview.png)
 
 Turns File Explorer into a macOS Tahoe-style Finder window, all in one mod.
 Explorer's own file list, navigation and keyboard shortcuts keep working
