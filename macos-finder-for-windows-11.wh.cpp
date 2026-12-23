@@ -9638,7 +9638,10 @@ RECT TabTarget(FinderWindow* w, HWND tab) {
         return {page.left - nav, page.top, page.right, page.bottom};
     }
     int x = v.sidebarWidth - nav;
-    int y = v.toolbarHeight;
+    // The XAML Explorer tab has a native command strip above the file view.
+    // Raise the tab so that strip sits behind the Finder toolbar instead of
+    // leaving it visible beneath the toolbar.
+    int y = v.toolbarHeight - Scale(w->root, 44);
     return {x, y, v.width,
             std::max(y, v.height - v.statusHeight)};
 }
