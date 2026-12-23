@@ -4,7 +4,7 @@
 // @description     Turns File Explorer into a macOS Tahoe-style Finder: floating sidebar, capsule toolbar, traffic lights and a status bar
 // @version         0.5.0
 // @author          Hamed Abdollahi
-// @github          https://github.com/h2wiga
+// @github          https://github.com/h2wiga2
 // @include         *
 // @architecture    x86-64
 // @compilerOptions -lcomctl32 -lgdiplus -lgdi32 -lole32 -loleaut32 -lshell32 -lshlwapi -luuid -luser32 -ladvapi32 -ldwmapi -luxtheme -lpropsys -lwlanapi -lbthprops -lruntimeobject -lpowrprof -ldxva2 -liphlpapi -lwinspool -lnetapi32
